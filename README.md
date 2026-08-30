@@ -2,20 +2,9 @@
 
 Computer Science Engineering student interested in software development and problem solving.
 
-### What I'm working on
+### Profiles
 
-- MERN Stack Development
-- Data Structures & Algorithms
-- Python and SQL
-
-### Skills
-
-**Languages:** C, C++, Python, JavaScript  
-**Frontend:** HTML, CSS, React.js  
-**Backend:** Node.js, Express.js  
-**Database:** MongoDB, SQL, SQLite  
-**Tools:** Git, GitHub, VS Code  
-**Core:** Data Structures & Algorithms, OOP, Problem Solving
+[LinkedIn](https://www.linkedin.com/in/prachi-choudhary-2943a2294) | [LeetCode](https://leetcode.com/u/Prachi_choudhary_05/) | [GitHub](https://github.com/prachi-choudhary703)
 
 ## Projects
 
@@ -37,6 +26,19 @@ A responsive web application for managing personal expenses, tracking transactio
 **Python, Tkinter, SQLite**
 
 A desktop application for managing hospital-related information using Python, Tkinter and SQLite.
-### Profiles
 
-[LinkedIn](https://www.linkedin.com/in/prachi-choudhary-2943a2294) | [LeetCode](https://leetcode.com/u/Prachi_choudhary_05/) | [GitHub](https://github.com/prachi-choudhary703)
+### Skills
+
+**Languages:** C, C++, Python, JavaScript  
+**Frontend:** HTML, CSS, React.js  
+**Backend:** Node.js, Express.js  
+**Database:** MongoDB, SQL, SQLite  
+**Tools:** Git, GitHub, VS Code  
+**Core:** Data Structures & Algorithms, OOP, Problem Solving
+
+### What I'm working on
+
+- MERN Stack Development
+- Data Structures & Algorithms
+- Python and SQL
+  
